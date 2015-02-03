@@ -6,7 +6,7 @@ Similar to TiVo Desktop software, pyTivo allows you to stream movies and music f
 
 To get started with pyTivo, please see the pyTivo page on [sourceforge](http://pytivo.sourceforge.net/).
 
-This project is essentially a clone of the Wmcbrine repository as of 12/24/2014, to which edits to the CSS, templates and modified icons have been added.
+This project is essentially a clone of the Wmcbrine repository as of 12/24/2014, to which edits to the CSS, templates and modified icons have been added. Please see my log for details on the types of changes made.
 
 ## ffmpeg
 You will need ffmpeg to run. You can get ffmpeg [here](https://www.ffmpeg.org/). Like pyTivo, ffmpeg runs on almost any platform. It has multi-threaded support for multicore processors to increase transcoding performance. Please see the pyTivo documentation for information on how to enable multicore support.
