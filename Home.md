@@ -1,5 +1,5 @@
 # myTivo
-This project is based off the Wmcbrine fork of pyTivo [here](https://github.com/wmcbrine/pytivo). This project enhances the standard CSS to enable pyTivo to display nicely on almost any modern browser in a desktop, laptop or mobile device. There are no logic changes to the python code. These changes are entirely cosmetic. 
+This project is based off the Wmcbrine fork of pyTivo [here](https://github.com/wmcbrine/pytivo). This project enhances the standard CSS to enable pyTivo to display nicely on almost any modern browser in a desktop, laptop or mobile device. There are no significant logic changes to the python code. These changes are entirely cosmetic. 
 
 This project is essentially a clone of the Wmcbrine repository as of 12/24/2014, to which minor edits to the CSS, templates and modified icons have been added. Please see my log for details on the types of changes made.
 
