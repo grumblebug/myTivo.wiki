@@ -15,5 +15,3 @@ You will need ffmpeg to run. You can get ffmpeg [here](https://www.ffmpeg.org/).
 ## Bugs
 While this project is mostly for my own personal enjoyment, I hope others might find it useful.  If you find any bugs with this pyTivo project, please enter them in my GitHub.
 
-## TiVo
-This project is in no way affiliated with [TiVo, Inc](http://www.tivo.com).
