@@ -1,0 +1,1 @@
+This project is in no way affiliated with [TiVo, Inc](http://www.tivo.com).
