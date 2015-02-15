@@ -12,4 +12,6 @@ The following schemes are available:
 * dusk.css
 * sunshine.css
 
-I am working on a way to select the color scheme from the settings page. Please let me know if you have any ideas.
+I am working on a way to select the color scheme from the settings page. The current plan is to implement a cgi script in python to copy the selected css on top of main.css.  This is a little hacky but it's the easiest way to achieve the desired result. If it turns out the pyTivo server supports php, I might use that instead.
+
+Please let me know if you have any ideas.
