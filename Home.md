@@ -1,7 +1,9 @@
 # myTivo
 This project is based off the Wmcbrine fork of pyTivo [here](https://github.com/wmcbrine/pytivo). This project enhances the standard CSS to enable pyTivo to display nicely on almost any modern browser in a desktop, laptop or mobile device. There are no significant logic changes to the python code. These changes are entirely cosmetic. 
 
-This project is essentially a clone of the Wmcbrine repository as of 12/24/2014, to which minor edits to the CSS, templates and modified icons have been added. Please see my log for details on the types of changes made.
+![pyTivo screen capture](http://4.bp.blogspot.com/-O1t6aXXghu4/VOA8O0vIIVI/AAAAAAAAnqQ/DJtzbVenykU/s1600/Screenshot%2B2015-02-15%2Bat%2B1.21.48%2BAM.png)
+
+This project is essentially a clone of the Wmcbrine repository, to which minor edits to the CSS, templates and modified icons have been added. Please see my log for details on the types of changes made.
 
 ## pyTivo
 Similar to TiVo Desktop software, pyTivo allows you to stream movies and music from your computer to your TiVo. However, pyTivo supports many more media encodings than TiVo Desktop. It also runs on almost any platform which will run Python and ffmpeg. People typically run pyTivo on NAS boxes, Windows, Mac, Linux, etc... Personally, I run it on Windows 7 on an Intel Atom.
