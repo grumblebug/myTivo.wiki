@@ -3,11 +3,13 @@ There are several color schemes available with this project. At the moment, user
 
 **Example:** `cp content/midnight.css content/main.css`
 
-There are currently five schemes available:
+The following schemes are available:
 * midnight.css
 * daybreak.css
 * sunset.css
 * forest.css
 * steel.css
+* dusk.css
+* sunshine.css
 
 I am working on a way to select the color scheme from the settings page. Please let me know if you have any ideas.
