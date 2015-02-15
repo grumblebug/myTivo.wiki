@@ -3,6 +3,8 @@ There are several color schemes available with this project. At the moment, user
 
 **Example:** `cp content/midnight.css content/main.css`
 
+Symbolic links may work, too. But they're untested.
+
 The following schemes are available:
 * midnight.css
 * daybreak.css
