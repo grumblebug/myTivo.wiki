@@ -1,7 +1,7 @@
 # Color Selection
 There are several color schemes available with this project. At the moment, users can select the scheme they want by copying it to main.css
 
-**Example:** `cd content; cp midnight.css main.css`
+**Example:** `cp content/midnight.css content/main.css`
 
 There are currently five schemes available:
 * midnight.css
