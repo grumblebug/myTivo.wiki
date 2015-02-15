@@ -10,4 +10,4 @@ There are currently five schemes available:
 * forest.css
 * steel.css
 
-I am working on a way to select the color scheme from the settings page.
+I am working on a way to select the color scheme from the settings page. Please let me know if you have any ideas.
