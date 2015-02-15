@@ -15,5 +15,5 @@ To get started with pyTivo, please see the pyTivo page on [sourceforge](http://p
 You will need ffmpeg to run. You can get ffmpeg [here](https://www.ffmpeg.org/). Like pyTivo, ffmpeg runs on almost any platform. It has multi-threaded support for multicore processors to increase transcoding performance. Please see the pyTivo documentation for information on how to enable multicore support.
 
 ## Bugs
-While this project is mostly for my own personal enjoyment, I hope others might find it useful.  If you find any bugs with this pyTivo project, please enter them in my GitHub.
+While this project is mostly for my own personal enjoyment, I hope others might find it useful.  If you find any bugs with this unofficial pyTivo project, please enter them in my GitHub.
 
