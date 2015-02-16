@@ -35,6 +35,7 @@ The following schemes are available:
 * steel.css
 * dusk.css
 * sunshine.css
+* blizzard.css
 
 ![midnight.css](http://2.bp.blogspot.com/-_msW5Xr-G8o/VOA-BXzm2mI/AAAAAAAAnqk/jLJWXX8mSbk/s1600/Screenshot%2B2015-02-15%2Bat%2B1.30.38%2BAM.png)
 ![steel.css](http://2.bp.blogspot.com/-zghBzybiw5I/VOA-BdPLmyI/AAAAAAAAnqc/2EqbguL4FIA/s1600/Screenshot%2B2015-02-15%2Bat%2B1.33.27%2BAM.png)
